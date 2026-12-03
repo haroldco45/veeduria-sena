@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T11:08:38.473Z",
+  "actualizado": "2026-12-03T13:43:01.882Z",
   "noticias": [
     {
       "titulo": "Investigación del SENA viajó desde Nariño hasta el congreso científico mundial en España",
@@ -146,7 +146,7 @@
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/gobierno/contraloria-investiga-posibles-irregularidades-en-el-sena-revisara-contratos-de-los-ultimos-tres-anos-505882",
       "fecha": "2026-11-06T02:52:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.teictXON6cQf8fjAHjgp2Q&pid=News"
+      "imagen": "http://www.bing.com/th?id=ONUT.VhCs-77lPhvv45_hDcclQw&pid=News"
     },
     {
       "titulo": "Contraloría llega al SENA por denuncias de presuntas irregularidades durante el gobierno Petro",
@@ -310,6 +310,13 @@
       "imagen": "http://www.bing.com/th?id=ONUT.zUMv4410oabtrtJEntGbeA&pid=News"
     },
     {
+      "titulo": "De la Espriella denuncia presunta irregularidades en contratación del Sena Córdoba; habrá auditorías en todas las sedes del país",
+      "fuente": "MSN",
+      "url": "https://www.msn.com/es-co/noticias/other/de-la-espriella-denuncia-presunta-irregularidades-en-contrataci%C3%B3n-del-sena-c%C3%B3rdoba-habr%C3%A1-auditor%C3%ADas-en-todas-las-sedes-del-pa%C3%ADs/ar-AA2g30qA",
+      "fecha": "2026-10-25T14:43:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Gn29EZEZkbIW7kPNTNJ5bg&pid=News"
+    },
+    {
       "titulo": "Abelardo De La Espriella anunció que llevará hallazgos del Sena a la Fiscalía: “Esto es una vergüenza”",
       "fuente": "Semana",
       "url": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-anuncio-que-llevara-hallazgos-del-sena-a-la-fiscalia-esto-es-una-verguenza/202621/",
@@ -359,20 +366,6 @@
       "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News"
     },
     {
-      "titulo": "De la Espriella denuncia presuntas irregularidades en contratos del Sena en Córdoba por $1.698 millones",
-      "fuente": "MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/de-la-espriella-denuncia-presuntas-irregularidades-en-contratos-del-sena-en-c%C3%B3rdoba-por-1-698-millones/ar-AA2g2WWV",
-      "fecha": "2026-10-25T11:19:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.1ukgjBqkALnL3BoJkUSnWQ&pid=News"
-    },
-    {
-      "titulo": "De la Espriella denuncia presunta irregularidades en contratación del Sena Córdoba; habrá auditorías en todas las sedes del país",
-      "fuente": "El Colombiano",
-      "url": "https://www.elcolombiano.com/colombia/de-la-espriella-denuncia-irregularidades-contratos-sena-cordoba-HA42718870",
-      "fecha": "2026-10-25T09:43:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Gn29EZEZkbIW7kPNTNJ5bg&pid=News"
-    },
-    {
       "titulo": "Gobierno nacional destapa presuntos actos de corrupción en la Regional Córdoba del SENA",
       "fuente": "LA RAZON.CO",
       "url": "https://larazon.co/gobierno-nacional-destapa-presuntos-actos-de-corrupcion-en-la-regional-cordoba-del-sena/",
@@ -420,6 +413,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmwtbVdmOVpndFBVQVFPTXVOWld3aFhqdjhFcHVJOUVfOHB6N0JMOVY3UHppSzJIM2RxWldoV05TM083YzZqS0Y0dDFtLU9LQkY4b0h5Z0RzcTZMcy0zekxqV3FnaFRVai00azZXSmwxdnRUUllLcGl2S3hPd19QQjkyWi1mWF9QRzYySEU0SVZUSXN3bTAzZ1JPSGhHZmlXcjNKNF9nUWNkdm5NMzFPQW5QSGFhTVlkTk9lNTVWSndZMHgzYXktdmo1cXVfY0pQ?oc=5",
       "fecha": "2026-10-25T07:00:00.000Z",
       "imagen": ""
+    },
+    {
+      "titulo": "De La Espriella denuncia presuntas irregularidades en contratos del Sena en Córdoba por $1.698 millones",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-denuncia-presuntas-irregularidades-en-contratos-del-sena-en-cordoba-por-1-698-millones-505085",
+      "fecha": "2026-10-25T06:20:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.1ukgjBqkALnL3BoJkUSnWQ&pid=News"
     }
   ]
 }
