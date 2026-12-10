@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T04:28:03.390Z",
+  "actualizado": "2026-12-10T20:04:26.496Z",
   "noticias": [
     {
       "titulo": "Investigación del SENA viajó desde Nariño hasta el congreso científico mundial en España",
@@ -128,6 +128,13 @@
       "imagen": ""
     },
     {
+      "titulo": "Contraloría investiga posibles irregularidades en el Sena: revisará contratos de los últimos tres años",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/contraloria-investiga-posibles-irregularidades-en-el-sena-revisara-contratos-de-los-ultimos-tres-anos-505882",
+      "fecha": "2026-11-06T07:50:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VhCs-77lPhvv45_hDcclQw&pid=News"
+    },
+    {
       "titulo": "Sena ni DPS se escaparon de presunta corrupción de Petro",
       "fuente": "El Meridiano",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMldoVG94ejJITnMyTUpOY3V6NUktZW1yU0ItSkxULWRPbl9nSzgxTjBtV2VDOVkzRnBCblBWTzdtMTFWVDg2WlNHRllEVnIzQXBiMmZoZklJWVJuOS1lVEN0MTZ5WmRnbE1nLVBIRDQzZHFXM3Q2ekxza2NaSHZrYVBGaHA0MXRZUWFKRVFibkFUN3Azc2RjanA4YzMtYXFT?oc=5",
@@ -140,13 +147,6 @@
       "url": "https://www.elpais.com.co/politica/contraloria-comenzo-investigacion-en-el-sena-por-denuncia-de-presuntas-irregularidades-durante-el-gobierno-anterior-0512.html",
       "fecha": "2026-11-06T03:30:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.t3dFvHvi4-xVKSegG4RGRQ&pid=News"
-    },
-    {
-      "titulo": "Contraloría investiga posibles irregularidades en el Sena: revisará contratos de los últimos tres años",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/gobierno/contraloria-investiga-posibles-irregularidades-en-el-sena-revisara-contratos-de-los-ultimos-tres-anos-505882",
-      "fecha": "2026-11-06T02:52:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.VhCs-77lPhvv45_hDcclQw&pid=News"
     },
     {
       "titulo": "Contraloría llega al SENA por denuncias de presuntas irregularidades durante el gobierno Petro",
