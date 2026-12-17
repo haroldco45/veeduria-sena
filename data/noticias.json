@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-17T10:25:58.159Z",
+  "actualizado": "2026-12-17T16:51:08.826Z",
   "noticias": [
+    {
+      "titulo": "Gobierno anuncia $210.000 millones para el SENA y un puente peatonal en Córdoba",
+      "fuente": "El Nuevo Siglo",
+      "url": "https://www.elnuevosiglo.com.co/nacion/gobierno-anuncia-210000-millones-para-el-sena-y-un-puente-peatonal-en-cordoba",
+      "fecha": "2026-12-15T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.D_WP0vZrlx_iUqZI8eyKKw&pid=News"
+    },
     {
       "titulo": "El Gobierno presentó la ponencia para el primer debate de la Ley de Rescate Fiscal, con cambios en aportes de salud, así como para el Icbf y el Sena",
       "fuente": "Infobae",
@@ -411,13 +418,6 @@
       "titulo": "“El Sena no es botín de los políticos”: presidente sobre irregularidades en Córdoba",
       "fuente": "El Meridiano",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVjZIVFp2YzBiRks2SXlNTjE3VEZHMjdkbjBKczNRZHk4YU5XRkwyaFBmQXhRTFRxbkdSNmoyQTZJMlFVakdDUTBkMkxKX0ZzRHFCN2Ewb041d0REOG5xMzEtSVhpNTNBTG80blUtS2dZUWRfWkJHa2libkpNeFh4WmFWa1JhU2pteERsazhTbVUwV09FbDFzQUVtak5qQ3RfRjNMUERpeDltb1RJY093UFM2cEZ5Vy01WWFxUW1UQ29nRjNYZXc?oc=5",
-      "fecha": "2026-10-25T07:00:00.000Z",
-      "imagen": ""
-    },
-    {
-      "titulo": "SENA Regional Sucre inauguró obras de infraestructura en la sede El Palomar, en Majagual",
-      "fuente": "SENA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmwtbVdmOVpndFBVQVFPTXVOWld3aFhqdjhFcHVJOUVfOHB6N0JMOVY3UHppSzJIM2RxWldoV05TM083YzZqS0Y0dDFtLU9LQkY4b0h5Z0RzcTZMcy0zekxqV3FnaFRVai00azZXSmwxdnRUUllLcGl2S3hPd19QQjkyWi1mWF9QRzYySEU0SVZUSXN3bTAzZ1JPSGhHZmlXcjNKNF9nUWNkdm5NMzFPQW5QSGFhTVlkTk9lNTVWSndZMHgzYXktdmo1cXVfY0pQ?oc=5",
       "fecha": "2026-10-25T07:00:00.000Z",
       "imagen": ""
     }
