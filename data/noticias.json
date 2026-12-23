@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-23T03:11:48.428Z",
+  "actualizado": "2026-12-23T10:43:08.573Z",
   "noticias": [
+    {
+      "titulo": "SENA Cauca: veeduría cuestiona compra de computadores",
+      "fuente": ":.Periodicovirtual.com.:",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbDZGaXRySTBvbzgzVU5HMDBIX2dnSFNyOExqSml6MGxaU0dSbEdaTHZIR1ZWNzFVdHZSN0x3RjAtV21NV1hkYWRvLTlhcWhPb0lSWkZuNjlPM1pzaGZ4dmZtbzJtNXo2WXluVUlPS0twQ2EyM2M0NEF4VzR4bTFNdVdSSQ?oc=5",
+      "fecha": "2026-12-23T03:58:56.000Z",
+      "imagen": ""
+    },
+    {
+      "titulo": "Bajo la lupa contratación por $2.640 millones para comprar computadores en el SENA Cauca",
+      "fuente": "Periodicovirtual.com",
+      "url": "https://periodicovirtual.com/sena-cauca-cuestionamientos-compra-computadores/",
+      "fecha": "2026-12-21T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.IHYGTv2PCuL-gb0YknbroQ&pid=News"
+    },
     {
       "titulo": "Más de 320 jóvenes del Sena recibieron su título: Abelardo De La Espriella los acompañó y dedicó mensaje",
       "fuente": "Revista Semana",
@@ -353,8 +367,8 @@
     },
     {
       "titulo": "De la Espriella denuncia presunta irregularidades en contratación del Sena Córdoba; habrá auditorías en todas las sedes del país",
-      "fuente": "MSN",
-      "url": "https://www.msn.com/es-co/noticias/other/de-la-espriella-denuncia-presunta-irregularidades-en-contrataci%C3%B3n-del-sena-c%C3%B3rdoba-habr%C3%A1-auditor%C3%ADas-en-todas-las-sedes-del-pa%C3%ADs/ar-AA2g30qA",
+      "fuente": "Yahoo Noticias en Español",
+      "url": "https://es-us.noticias.yahoo.com/espriella-denuncia-presunta-irregularidades-contrataci%C3%B3n-214313781.html",
       "fecha": "2026-10-25T14:43:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Gn29EZEZkbIW7kPNTNJ5bg&pid=News"
     },
@@ -375,7 +389,7 @@
     {
       "titulo": "De la Espriella anuncia revisión de toda la contratación del Sena a nivel nacional",
       "fuente": "MSN",
-      "url": "https://www.msn.com/es-co/noticias/politica/de-la-espriella-anuncia-revisi%C3%B3n-de-toda-la-contrataci%C3%B3n-del-sena-a-nivel-nacional/ar-AA2g34SH",
+      "url": "https://www.msn.com/es-co/noticias/other/de-la-espriella-anuncia-revisi%C3%B3n-de-toda-la-contrataci%C3%B3n-del-sena-a-nivel-nacional/ar-AA2g34SH",
       "fecha": "2026-10-25T12:49:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.B8TynAvJ2CoBPuZgaE_C8A&pid=News"
     },
@@ -406,20 +420,6 @@
       "url": "https://www.msn.com/es-co/noticias/other/gobierno-denuncia-presuntas-irregularidades-en-millonarios-contratos-del-sena-en-c%C3%B3rdoba/ar-AA2g2KD1",
       "fecha": "2026-10-25T11:22:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News"
-    },
-    {
-      "titulo": "Gobierno nacional destapa presuntos actos de corrupción en la Regional Córdoba del SENA",
-      "fuente": "LA RAZON.CO",
-      "url": "https://larazon.co/gobierno-nacional-destapa-presuntos-actos-de-corrupcion-en-la-regional-cordoba-del-sena/",
-      "fecha": "2026-10-25T09:36:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cW9cNsXJzaUWtNt5QQ8YcA&pid=News"
-    },
-    {
-      "titulo": "“Esto es una vergüenza”: Presidente De La Espriella reacciona a fallas en obras del SENA en Córdoba",
-      "fuente": "Caracol Radio",
-      "url": "https://caracol.com.co/2026/10/25/esto-es-una-verguenza-presidente-de-la-espriella-reacciona-a-fallas-en-obras-del-sena-en-sucre/",
-      "fecha": "2026-10-25T08:33:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.kSUBYiMuVHoxVGyjpBpJDA&pid=News"
     }
   ]
 }
