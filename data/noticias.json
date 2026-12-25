@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:19:41.694Z",
+  "actualizado": "2026-12-25T22:05:44.510Z",
   "noticias": [
     {
       "titulo": "InnovaCABP 2026 cierra con éxito en el SENA Regional Córdoba exaltando la investigación de los semilleros formativos",
@@ -112,6 +112,13 @@
       "url": "https://hoydiariodelmagdalena.com.co/archivos/1314271/hay-que-limpiar-el-sena-abelardo-anuncia-depuracion-por-presunta-corrupcion",
       "fecha": "2026-11-17T13:17:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.1zl5ryRhMrm_FRnQkNObug&pid=News"
+    },
+    {
+      "titulo": "De la Espriella reveló a ‘D.I.O.S.’ la nueva estrategia para “depurar” el SENA tras acusar al gobierno Petro de “robárselo y politizarlo”",
+      "fuente": "El Colombiano",
+      "url": "https://www.elcolombiano.com/colombia/abelardo-de-la-espriella-revela-dios-estrategia-depurar-sena-robada-gobierno-petro-KA43708516",
+      "fecha": "2026-11-17T12:23:00.000Z",
+      "imagen": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c0/1280d720/none/11101/JABW/foto-de-la-espriella-ordeno-depurar_52162553_20261117195929.jpg"
     },
     {
       "titulo": "Abelardo de la Espriella anunció proyecto para actualizar los programas del Sena al que llamaraá D.I.O.S.: “A lo mejor nos entutelan por esto”",
@@ -413,13 +420,6 @@
       "url": "https://www.infobae.com/colombia/2026/10/25/abelardo-de-la-espriella-denuncio-presunta-corrupcion-en-una-de-las-sedes-del-sena-esto-apenas-es-la-punta-del-iceberg/",
       "fecha": "2026-10-25T12:25:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Wc0I1hobhwdvHeEpjxw9Hw&pid=News"
-    },
-    {
-      "titulo": "Presidente De La Espriella destapa presuntas irregularidades en contratos del SENA",
-      "fuente": "Red+ Noticias",
-      "url": "https://redmas.com.co/colombia/esto-es-una-verguenza-presidente-de-la-espriella-destapa-olla-podrida-en-el-sena-y-anuncia-decision-con-la-entidad-20261025-0010.html",
-      "fecha": "2026-10-25T12:24:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.g5rL6FIZSMa-h0ITiunM4w&pid=News"
     }
   ]
 }
